@@ -8,7 +8,6 @@ version = "2025.0.1"
 authors = [{ name = "Bertram Aakjær", email = "work.aakjaer@gmail.com" }]
 description = "Project Description"
 readme = "README.md"
-license = {file = "LICENSE"}
 requires-python = ">=3.13"
 dependencies = []
 
@@ -19,6 +18,4 @@ project_name = "project_name.main:main"
 Homepage = "https://aakjaer.site"
 
 [dependency-groups]
-dev = [
-    "pyinstaller>=6.17.0"
-]
+dev = ["pyinstaller>=6.17.0"]
